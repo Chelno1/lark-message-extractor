@@ -1,0 +1,33 @@
+{
+  "bot": {
+    "enable": true
+  },
+  "scopes": {
+    "user": [
+      "im:chat.members:write_only",
+      "im:message.reactions:read",
+      "im:message:readonly",
+      "im:chat:read",
+      "im:chat:readonly",
+      "contact:user.employee_id:readonly",
+      "contact:contact.base:readonly",
+      "contact:user.id:readonly"
+    ],
+    "tenant": [
+      "im:chat.members:write_only",
+      "im:message.reactions:read",
+      "im:message:readonly",
+      "im:chat:read",
+      "im:chat:readonly",
+      "contact:user.employee_id:readonly",
+      "contact:contact.base:readonly",
+      "contact:user.id:readonly"
+    ]
+  },
+  "events": {
+    "items": {
+      "user": [],
+      "tenant": []
+    }
+  }
+}

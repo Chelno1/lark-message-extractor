@@ -1,0 +1,7 @@
+{
+  "code": {
+    "entry": "src/lark_message_extractor/main.py",
+    "work_dir": ".",
+    "runtime": "python"
+  }
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40478ae630000e31af391326372",
+    "ts": "2025-10-21 15:54:42",
+    "ts_timestamp": 1761033282,
+    "sender": {
+      "id": "",
+      "id_type": "",
+      "sender_type": ""
+    },
+    "body": "{\"template\":\"{from_user} started the group chat.\",\"from_user\":[\"用户788591\"],\"to_chatters\":[],\"divider_text\":{}}",
+    "chat_name": "测试群1",
+    "user_name": "",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40478a7d70c80e3a9b51aaa74a5",
+    "ts": "2025-10-21 15:54:51",
+    "ts_timestamp": 1761033291,
+    "sender": {
+      "id": "ou_21e5937ea61486dd1835b03be5e6675d",
+      "id_type": "open_id",
+      "sender_type": "user"
+    },
+    "body": "{\"text\":\"测试消息\"}",
+    "chat_name": "测试群1",
+    "user_name": "用户788591",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b4040499e91180f1ee0baee3ed13",
+    "ts": "2025-10-21 16:12:37",
+    "ts_timestamp": 1761034357,
+    "sender": {
+      "id": "",
+      "id_type": "",
+      "sender_type": ""
+    },
+    "body": "{\"template\":\"{from_user} invited {to_chatters} to the group. New members can view all chat history.\",\"from_user\":[\"用户788591\"],\"to_chatters\":[\"聊天消息获取与保存\"],\"divider_text\":{}}",
+    "chat_name": "测试群1",
+    "user_name": "",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40b327e8a56c0f20e493ed42800",
+    "ts": "2025-10-22 14:15:46",
+    "ts_timestamp": 1761113746,
+    "sender": {
+      "id": "ou_21e5937ea61486dd1835b03be5e6675d",
+      "id_type": "open_id",
+      "sender_type": "user"
+    },
+    "body": "{\"text\":\"随便打的几个字，测试用\"}",
+    "chat_name": "测试群1",
+    "user_name": "用户788591",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40b3d6edf8940f196967c41b54f",
+    "ts": "2025-10-22 14:28:18",
+    "ts_timestamp": 1761114498,
+    "sender": {
+      "id": "ou_21e5937ea61486dd1835b03be5e6675d",
+      "id_type": "open_id",
+      "sender_type": "user"
+    },
+    "body": "{\"text\":\"[抠鼻][尬笑]\"}",
+    "chat_name": "测试群1",
+    "user_name": "用户788591",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40b3d6083c680f2f4822b38aeea",
+    "ts": "2025-10-22 14:28:28",
+    "ts_timestamp": 1761114508,
+    "sender": {
+      "id": "ou_21e5937ea61486dd1835b03be5e6675d",
+      "id_type": "open_id",
+      "sender_type": "user"
+    },
+    "body": "{\"text\":\"测试文件如下\"}",
+    "chat_name": "测试群1",
+    "user_name": "用户788591",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40b3d723656c0ecfba13a1f4179",
+    "ts": "2025-10-22 14:28:47",
+    "ts_timestamp": 1761114527,
+    "sender": {
+      "id": "ou_21e5937ea61486dd1835b03be5e6675d",
+      "id_type": "open_id",
+      "sender_type": "user"
+    },
+    "body": "{\"file_key\":\"file_v3_00ra_884a4188-c36d-48d2-8a17-7945c472496g\",\"file_name\":\"延锋文档助手 Demo PRD.docx\"}",
+    "chat_name": "测试群1",
+    "user_name": "用户788591",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [
+      {
+        "file_key": "file_v3_00ra_884a4188-c36d-48d2-8a17-7945c472496g",
+        "type": "file",
+        "file_name": "延锋文档助手 Demo PRD.docx",
+        "size": 0,
+        "local_path": "data/attachments/延锋文档助手 Demo PRD.docx"
+      }
+    ],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  },
+  {
+    "chat_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a",
+    "space_id": "",
+    "thread_id": "",
+    "message_id": "om_x100b40bc38db71600f30108e855c2d1",
+    "ts": "2025-10-22 15:27:29",
+    "ts_timestamp": 1761118049,
+    "sender": {
+      "id": "",
+      "id_type": "",
+      "sender_type": ""
+    },
+    "body": "{\"template\":\"{from_user} updated the group name from \\\"{old_group_name}\\\" to \\\"{group_name}\\\".\",\"from_user\":[\"用户788591\"],\"to_chatters\":[],\"divider_text\":{}}",
+    "chat_name": "测试群1",
+    "user_name": "",
+    "mentions": [],
+    "reactions": [],
+    "attachments": [],
+    "reply_to_id": "",
+    "Session_id": "oc_0abacf424f02a75ba2bd1e6e91b67e3a"
+  }
+]
