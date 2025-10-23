@@ -139,6 +139,7 @@ class MessageExporter:
             reactions=reactions,
             attachments=attachments,
             reply_to_id=full_msg.get("parent_id", ""),
+            root_id=full_msg.get("root_id", ""),
             session_id=full_msg.get("chat_id", ""),
         )
 

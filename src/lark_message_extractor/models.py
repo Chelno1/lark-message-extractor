@@ -42,6 +42,7 @@ class Message:
     reactions: List[Dict[str, Any]] = field(default_factory=list)
     attachments: List[Attachment] = field(default_factory=list)
     reply_to_id: str = ""
+    root_id: str = ""
     session_id: str = ""
     space_id: str = ""
     thread_id: str = ""
@@ -80,5 +81,6 @@ class Message:
                 for att in self.attachments
             ],
             "reply_to_id": self.reply_to_id,
+            "root_id": self.root_id,
             "Session_id": self.session_id,
         }
