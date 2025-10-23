@@ -6,15 +6,9 @@ import json
 from datetime import datetime
 from typing import Any, Dict, List
 
-from .constants import (
-    FILE_EXTENSIONS,
-    MILLISECONDS_TO_SECONDS,
-    MSG_TYPE_AUDIO,
-    MSG_TYPE_FILE,
-    MSG_TYPE_IMAGE,
-    MSG_TYPE_MEDIA,
-    MSG_TYPE_POST,
-)
+from .constants import (FILE_EXTENSIONS, MILLISECONDS_TO_SECONDS,
+                        MSG_TYPE_AUDIO, MSG_TYPE_FILE, MSG_TYPE_IMAGE,
+                        MSG_TYPE_MEDIA, MSG_TYPE_POST)
 from .models import Attachment
 
 

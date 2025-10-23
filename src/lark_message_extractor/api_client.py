@@ -9,18 +9,10 @@ from typing import Any, Dict, List, Optional
 
 import requests
 
-from .constants import (
-    API_ENDPOINTS,
-    DEFAULT_HEADERS,
-    DEFAULT_PAGE_SIZE,
-    ERROR_CODE_MESSAGE_RECALLED,
-)
-from .exceptions import (
-    APIError,
-    AuthenticationError,
-    BotNotInChatError,
-    MessageNotFoundError,
-)
+from .constants import (API_ENDPOINTS, DEFAULT_HEADERS, DEFAULT_PAGE_SIZE,
+                        ERROR_CODE_MESSAGE_RECALLED)
+from .exceptions import (APIError, AuthenticationError, BotNotInChatError,
+                         MessageNotFoundError)
 
 
 class LarkAPIClient:
@@ -344,10 +336,14 @@ class LarkAPIClient:
             result = self._make_request("GET", url, headers=headers)
             return result.get("data", {})
         except APIError as e:
-            print(f"WARNING: Failed to get chat info for {chat_id}: {e}", file=sys.stderr)
+            print(
+                f"WARNING: Failed to get chat info for {chat_id}: {e}", file=sys.stderr
+            )
             return {}
 
-    def get_user_info(self, user_id: str, user_id_type: str = "open_id") -> Dict[str, Any]:
+    def get_user_info(
+        self, user_id: str, user_id_type: str = "open_id"
+    ) -> Dict[str, Any]:
         """获取用户信息(使用 GET /users/batch 接口)
 
         Args:
@@ -364,18 +360,17 @@ class LarkAPIClient:
             # 使用 GET /users/batch 接口
             url = API_ENDPOINTS["batch_user_info"]
             headers = {"Authorization": f"Bearer {self.access_token}"}
-            params = {
-                "user_ids": user_id,
-                "user_id_type": user_id_type
-            }
-            
+            params = {"user_ids": user_id, "user_id_type": user_id_type}
+
             result = self._make_request("GET", url, headers=headers, params=params)
             items = result.get("data", {}).get("items", [])
-            
+
             if items:
                 return items[0]
             return {}
-            
+
         except APIError as e:
-            print(f"WARNING: Failed to get user info for {user_id}: {e}", file=sys.stderr)
+            print(
+                f"WARNING: Failed to get user info for {user_id}: {e}", file=sys.stderr
+            )
             return {}

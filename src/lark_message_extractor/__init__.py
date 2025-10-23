@@ -14,6 +14,7 @@ from .exceptions import (APIError, AuthenticationError, BotNotInChatError,
 from .exporter import MessageExporter
 from .main import main
 from .models import Attachment, Message, Sender
+from .output_writers import CSVWriter, JSONWriter
 
 __all__ = [
     # Main entry point
@@ -26,6 +27,9 @@ __all__ = [
     "Message",
     "Sender",
     "Attachment",
+    # Output writers
+    "JSONWriter",
+    "CSVWriter",
     # Exceptions
     "LarkExtractorError",
     "AuthenticationError",

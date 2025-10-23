@@ -9,11 +9,8 @@ from typing import Any, Dict, List
 from .api_client import LarkAPIClient
 from .config import Config
 from .models import Message, Sender
-from .utils import (
-    convert_milliseconds_to_seconds,
-    extract_attachments_from_content,
-    format_timestamp,
-)
+from .utils import (convert_milliseconds_to_seconds,
+                    extract_attachments_from_content, format_timestamp)
 
 
 class MessageExporter:
@@ -168,9 +165,7 @@ class MessageExporter:
 
         return processed_messages
 
-    def _download_attachments(
-        self, message_id: str, attachments: List
-    ) -> None:
+    def _download_attachments(self, message_id: str, attachments: List) -> None:
         """下载消息中的附件
 
         Args:
